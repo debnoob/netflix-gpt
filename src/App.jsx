@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import './App.css'
+import Login from './components/Login'
+import Body from './components/Body'
 
 
 function App() {
@@ -8,7 +10,8 @@ function App() {
   return (
     <>
      <div>
-      <h1 className = 'text-3xl font-bold text-red-500'>Hi</h1>
+     <Body></Body>
+     
      </div>
     </>
   )
