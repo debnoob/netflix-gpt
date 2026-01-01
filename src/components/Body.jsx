@@ -11,6 +11,10 @@ const Body = () => {
         {
              path : '/browser',
              element : <Body/>
+        },
+        {
+            path : '/register',
+            element : <Login/>
         }
     ])
     return (
